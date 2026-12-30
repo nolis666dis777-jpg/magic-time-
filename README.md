@@ -60,6 +60,9 @@ Spells that hit creatures also affect players and pets.
 |---|---|---|
 | Specialized CAD | Locks to the discipline of its first cast; loads and recovers twice as fast | Like the CAD, with gold in place of iron |
 | Long-Range CAD | 64 block reach; slower and costs 50% more | CAD + spyglass + shard |
+| Orrery CAD | All disciplines; 25% cheaper and faster; hoops glow while loading | CAD in the middle, diamonds left and right, amethyst above and below, gold in the corners |
+| Hand of the Haven: Mercy | All disciplines; each cast heals one heart | CAD + diamond + golden apple + quartz |
+| Hand of the Haven: Judgment | All disciplines; 40 block reach | CAD + diamond + blaze powder + obsidian |
 | Inertial Greatsword | Right-click: 6 s of fast, extra-heavy hits (30 psions) | Four iron in a square (top right), shard bottom left |
 | Phase Edge | Hits add armor-ignoring damage (6 psions) | Diagonal: iron top right, quartz middle, shard bottom left |
 | Flying Knives | Strikes up to 5 hostile mobs in front of you (20 psions) | Iron in the four corners, shard in the middle |
