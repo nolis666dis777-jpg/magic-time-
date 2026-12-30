@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="arcanescience"
+version="0.1.0"
+displayName="Arcane Science"
+description='''Magic as applied science: dream of psions, build a casting device, and rewrite the world.'''
+
+[[dependencies.arcanescience]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.arcanescience]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"
