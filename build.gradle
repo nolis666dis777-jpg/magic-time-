@@ -1,0 +1,30 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.149'
+}
+
+version = '0.1.0'
+group = 'com.arcanescience'
+base.archivesName = 'arcanescience'
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    // Any 21.1.x release targets Minecraft 1.21.1.
+    version = '21.1.200'
+
+    runs {
+        client { client() }
+        server { server() }
+    }
+
+    mods {
+        arcanescience {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
